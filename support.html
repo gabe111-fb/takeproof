@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Takeproof Support</title>
+<style>
+:root{--bg:#F7F5F1;--surface:#FFF;--text:#1C1C1E;--muted:#55555A;--line:#E2DED6;--tint:#9A5B00;--tint-text:#FFF}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#111113;--surface:#1C1C1F;--text:#F2F2F4;--muted:#AEAEB2;--line:#2C2C30;--tint:#FFB340;--tint-text:#1C1C1E}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 16px 64px}h1{font-size:34px;line-height:1.15;margin:0 0 8px}h2{font-size:21px;margin:32px 0 8px}
+.muted{color:var(--muted)}a{color:var(--tint)}nav{margin-bottom:24px;font-size:15px}
+form{display:grid;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
+label{font-weight:600}input,textarea{font:inherit;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text)}
+button{font:inherit;font-weight:600;border:0;border-radius:12px;background:var(--tint);color:var(--tint-text);padding:14px;min-height:48px;cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--tint);outline-offset:2px}
+</style></head><body><main><nav><a href="support.html">Support</a> · <a href="privacy.html">Privacy</a></nav>
+<h1>Support</h1>
+<p>Questions, a bug, or a take that didn't come back? Write to us below — we usually reply within two working days.</p>
+<h2>Quick answers</h2>
+<p><b>The app closed while I was recording.</b> Open Takeproof again. It finds the take and recovers it automatically; you lose at most a second or two.</p>
+<p><b>My take has no sound.</b> Check that Takeproof has microphone access in Settings › Privacy & Security › Microphone. The recording screen shows a level meter before you start.</p>
+<p><b>Restore a purchase.</b> Settings in Takeproof › Restore purchases, signed in with the same Apple Account you bought with.</p>
+<p><b>Cancel Pro Yearly.</b> iPhone Settings › your name › Subscriptions › Takeproof.</p>
+<h2>Contact</h2>
+<form action="https://formspree.io/f/mgakjrzk" method="post">
+<input type="hidden" name="topic" value="support">
+<label for="email">Your email</label><input id="email" name="email" type="email" required autocomplete="email">
+<label for="msg">Message</label><textarea id="msg" name="message" rows="6" required></textarea>
+<button type="submit">Send</button>
+<p class="muted" style="margin:0;font-size:14px">Your message is delivered to us through Formspree. See the <a href="privacy.html">privacy policy</a>.</p>
+</form>
+<p class="muted" style="margin-top:48px;font-size:14px">Takeproof is made by Gasya Koc, Alfred-Jung-Straße 12 (App. 320537), 10369 Berlin, Germany. Contact: <a href="mailto:gabeapps.support@gmail.com">gabeapps.support@gmail.com</a></p>
+</main></body></html>
